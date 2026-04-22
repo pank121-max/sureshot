@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
+  <title>BDG WIN Official | Premium Signals — Neon Aurora Edition</title>
+  
+  <!-- Google Fonts + Font Awesome Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* FULL MOBILE SCREEN — FRESH NEON AURORA THEME (different vibrant color palette) */
+    html, body {
+      width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      /* NEW COLOR SCHEME: electric emerald, deep indigo, amber glow, vivid violet */
+      background: radial-gradient(circle at 10% 30%, #0b6e4f, #1e1a5e, #4a154b, #0a0f1a);
+      background-attachment: fixed;
+      font-family: 'Inter', 'Poppins', sans-serif;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: flex-start;
+      min-height: 100vh;
+      padding: 0;
+      margin: 0;
+      position: relative;
+      animation: bgFlowNeon 14s infinite alternate ease-in-out;
+    }
+
+    /* SMOOTH BACKGROUND SHIFT — NEW VIBRANT HUES */
+    @keyframes bgFlowNeon {
+      0% {
+        background: radial-gradient(circle at 10% 30%, #0b6e4f, #1e1a5e, #4a154b, #0a0f1a);
+      }
+      50% {
+        background: radial-gradient(circle at 85% 65%, #f0a500, #00b4aa, #3c096c, #020212);
+      }
+      100% {
+        background: radial-gradient(circle at 40% 85%, #00d68f, #9b5de5, #e85d04, #0b0b20);
+      }
+    }
+
+    /* grain texture overlay (kept) */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: repeating-linear-gradient(45deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 2px, transparent 2px, transparent 8px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* FRESH COLOR SPOTS — neon lime + electric violet + deep amber */
+    body::after {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 15% 50%, rgba(0, 230, 150, 0.2), transparent 55%),
+                  radial-gradient(circle at 85% 20%, rgba(155, 93, 229, 0.25), transparent 60%),
+                  radial-gradient(circle at 55% 85%, rgba(232, 93, 4, 0.2), transparent 55%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* MAIN CONTAINER - GLASSMORPHISM WITH FRESH RAINBOW BORDER (teal/orange/purple) */
+    .container {
+      width: 100%;
+      max-width: 100%;
+      background: rgba(8, 12, 30, 0.7);
+      backdrop-filter: blur(16px);
+      border-radius: 0;
+      padding: 1.8rem 1.5rem 2.2rem;
+      transition: all 0.3s ease;
+      animation: fadeSlideUp 0.8s cubic-bezier(0.2, 0.9, 0.4, 1.2);
+      position: relative;
+      z-index: 2;
+      border-top: 3px solid;
+      border-bottom: 2px solid;
+      border-image: linear-gradient(115deg, #00f5a0, #ffb347, #6a4eff, #ff66c0) 1;
+      border-image-slice: 1;
+      box-shadow: 0 25px 40px -12px rgba(0, 0, 0, 0.6);
+    }
+
+    @keyframes fadeSlideUp {
+      0% {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* TITLE GRADIENT — NEON CITRUS TO COOL MINT */
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #e6ff70, #2affb6, #ffb347, #ff66f0, #70e6ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+      margin-bottom: 0.2rem;
+      text-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+
+    /* LOGO + LIVE PULSE RINGS — UPDATED COLORS (emerald, gold, cyan) */
+    .logo-live-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0.5rem 0 1rem 0;
+      position: relative;
+    }
+
+    .logo-ring-container {
+      position: relative;
+      width: 140px;
+      height: 140px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #00e676, #ffaa33, #b96eff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+      box-shadow: 0 15px 35px rgba(0, 230, 150, 0.6), 0 0 0 3px rgba(255, 200, 80, 0.7);
+      transition: transform 0.2s ease;
+      position: relative;
+      z-index: 10;
+    }
+
+    .logo:active {
+      transform: scale(0.96);
+    }
+
+    .logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      background: #0f0f17;
+    }
+
+    /* PULSE RINGS — FRESH PALETTE (vivid cyan, lime, gold, magenta, electric blue) */
+    .pulse-ring {
+      position: absolute;
+      border-radius: 50%;
+      background: transparent;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      animation: pulseRing 2.2s infinite ease-out;
+      opacity: 0;
+      z-index: 1;
+    }
+
+    .ring-1 {
+      width: 140px;
+      height: 140px;
+      border: 2.5px solid rgba(0, 255, 170, 0.95);
+      box-shadow: 0 0 16px #00ffaa;
+      animation-delay: 0s;
+    }
+    .ring-2 {
+      width: 162px;
+      height: 162px;
+      border: 2px solid rgba(255, 200, 70, 0.9);
+      box-shadow: 0 0 14px #ffc84d;
+      animation-delay: 0.4s;
+    }
+    .ring-3 {
+      width: 184px;
+      height: 184px;
+      border: 1.8px solid rgba(100, 210, 255, 0.9);
+      box-shadow: 0 0 18px #64d2ff;
+      animation-delay: 0.8s;
+    }
+    .ring-4 {
+      width: 206px;
+      height: 206px;
+      border: 1.6px solid rgba(255, 105, 180, 0.85);
+      box-shadow: 0 0 16px #ff69b4;
+      animation-delay: 1.2s;
+    }
+    .ring-5 {
+      width: 228px;
+      height: 228px;
+      border: 1.4px solid rgba(155, 93, 229, 0.85);
+      box-shadow: 0 0 20px #9b5de5;
+      animation-delay: 1.6s;
+    }
+
+    @keyframes pulseRing {
+      0% {
+        opacity: 0.8;
+        transform: translate(-50%, -50%) scale(0.92);
+      }
+      50% {
+        opacity: 0.5;
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(1.48);
+      }
+    }
+
+    /* OFFICIAL TAG — NEO AURORA GLOW */
+    .tag {
+      background: linear-gradient(115deg, rgba(0, 200, 120, 0.3), rgba(110, 70, 220, 0.4));
+      backdrop-filter: blur(8px);
+      padding: 0.5rem 1.4rem;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      border: 1px solid rgba(0, 255, 200, 0.8);
+      color: #e0ffea;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      box-shadow: 0 0 12px rgba(0, 230, 150, 0.6);
+    }
+
+    .live-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: #6effb0;
+      border-radius: 50%;
+      box-shadow: 0 0 12px #2effbc, 0 0 5px #00ffaa;
+      animation: softPulse 1s infinite alternate;
+      margin-right: 4px;
+    }
+
+    @keyframes softPulse {
+      0% { opacity: 0.4; transform: scale(0.8); background: #ffa95c; box-shadow: 0 0 5px #ffa95c;}
+      100% { opacity: 1; transform: scale(1.3); background: #5effbc; box-shadow: 0 0 18px #4effb0;}
+    }
+
+    /* MAIN SLOGAN — ENERGETIC MIX (coral, gold, electric violet) */
+    .main-text {
+      font-size: 2.1rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin: 0.6rem 0 1rem;
+      background: linear-gradient(125deg, #FCE762, #FF9F4A, #FF5F6D, #C77DFF, #48CAE4);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      letter-spacing: -0.2px;
+    }
+
+    /* HIGHLIGHT CARDS — DEEP CYAN & AMBER GLOW */
+    .highlight-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: 20px 0 24px;
+    }
+
+    .highlight {
+      background: linear-gradient(105deg, rgba(0, 180, 140, 0.25), rgba(255, 140, 50, 0.2));
+      backdrop-filter: blur(6px);
+      padding: 1rem 1.2rem;
+      border-radius: 2rem;
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border: 1px solid rgba(0, 255, 170, 0.65);
+      transition: all 0.25s ease;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+      color: #fff9e8;
+    }
+
+    .highlight i {
+      font-size: 1.4rem;
+      filter: drop-shadow(0 0 4px #ffb347);
+      background: linear-gradient(145deg, #ffcc66, #ff9966);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .highlight:active {
+      transform: scale(0.98);
+      background: linear-gradient(105deg, rgba(0, 220, 160, 0.35), rgba(255, 160, 70, 0.3));
+      border-color: #b9ffb0;
+    }
+
+    /* TELEGRAM BUTTON — EXPLOSIVE FRESH GRADIENT (emerald to coral to deep blue) */
+    .btn-telegram {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: linear-gradient(95deg, #00c49a, #f0a500, #5f5fff);
+      color: white;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.2rem;
+      padding: 1rem 1.2rem;
+      border-radius: 60px;
+      margin: 0.8rem 0 1rem;
+      transition: all 0.25s ease;
+      box-shadow: 0 12px 28px rgba(0, 196, 154, 0.6);
+      border: none;
+      letter-spacing: 0.5px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-telegram::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.6s;
+    }
+
+    .btn-telegram:active::before {
+      left: 100%;
+    }
+
+    .btn-telegram i {
+      font-size: 1.5rem;
+      transition: transform 0.2s;
+    }
+
+    .btn-telegram:active {
+      transform: scale(0.97);
+      box-shadow: 0 6px 18px rgba(0, 196, 154, 0.8);
+    }
+
+    /* ADS SECTION — FRESH ACCENTS */
+    .ads {
+      font-size: 0.75rem;
+      color: #d9ffd6;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 0.7rem 1rem;
+      border-radius: 2rem;
+      margin-top: 0.8rem;
+      text-align: center;
+      backdrop-filter: blur(4px);
+      border: 0.5px solid rgba(0, 255, 170, 0.6);
+    }
+
+    .ads a {
+      color: #ffdd99;
+      text-decoration: none;
+      font-weight: 700;
+      transition: color 0.2s, text-shadow 0.2s;
+    }
+
+    .ads a:active {
+      color: #ffb347;
+      text-shadow: 0 0 5px #ffbf00;
+    }
+
+    .footer {
+      font-size: 0.72rem;
+      color: #cffbe5;
+      line-height: 1.45;
+      margin-top: 1.5rem;
+      border-top: 1.5px dashed rgba(0, 255, 180, 0.7);
+      padding-top: 1.2rem;
+      text-align: center;
+      background: rgba(0,0,0,0.2);
+      border-radius: 24px;
+    }
+
+    /* DYNAMIC GLOW (mouse move) */
+    .container {
+      --x-pos: 50%;
+      --y-pos: 50%;
+      position: relative;
+    }
+    .container::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at var(--x-pos, 50%) var(--y-pos, 50%), rgba(0, 255, 150, 0.28), rgba(255, 100, 200, 0) 80%);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.3s;
+      z-index: -1;
+    }
+    .container:hover::before {
+      opacity: 1;
+    }
+
+    /* RESPONSIVE TWEAKS (unchanged structure) */
+    @media (max-width: 560px) {
+      .container {
+        padding: 1.4rem 1.2rem 1.8rem;
+      }
+      .main-text {
+        font-size: 1.75rem;
+      }
+      .btn-telegram {
+        font-size: 1.05rem;
+        padding: 0.85rem 1rem;
+      }
+      .highlight {
+        padding: 0.85rem 1rem;
+        font-size: 0.92rem;
+      }
+      h1 {
+        font-size: 1.95rem;
+      }
+      .logo-ring-container {
+        width: 120px;
+        height: 120px;
+      }
+      .logo {
+        width: 110px;
+        height: 110px;
+      }
+      .ring-1 { width: 120px; height: 120px; }
+      .ring-2 { width: 138px; height: 138px; }
+      .ring-3 { width: 156px; height: 156px; }
+      .ring-4 { width: 174px; height: 174px; }
+      .ring-5 { width: 192px; height: 192px; }
+    }
+
+    @media (max-width: 400px) {
+      .container {
+        padding: 1.2rem 1rem;
+      }
+      .main-text {
+        font-size: 1.55rem;
+      }
+      .logo-ring-container {
+        width: 100px;
+        height: 100px;
+      }
+      .logo {
+        width: 92px;
+        height: 92px;
+      }
+      .ring-1 { width: 100px; height: 100px; }
+      .ring-2 { width: 116px; height: 116px; }
+      .ring-3 { width: 132px; height: 132px; }
+      .ring-4 { width: 148px; height: 148px; }
+      .ring-5 { width: 164px; height: 164px; }
+    }
+
+    .btn-telegram, .highlight, .ads a, .tag {
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  
+  <div style="text-align: center;">
+    <h1>✦ BDG WIN ✦</h1>
+  </div>
+
+  <!-- LOGO WITH MULTICOLOR PULSE RINGS - NEW LOGO (same image link) -->
+  <div class="logo-live-wrapper">
+    <div class="logo-ring-container">
+      <div class="pulse-ring ring-1"></div>
+      <div class="pulse-ring ring-2"></div>
+      <div class="pulse-ring ring-3"></div>
+      <div class="pulse-ring ring-4"></div>
+      <div class="pulse-ring ring-5"></div>
+      <div class="logo">
+        <!-- logo from original postimg, preserved -->
+        <img src="https://i.postimg.cc/Sj8PLxRJ/logo.png" alt="BDG WIN Official Logo - Neon Edition" onerror="this.onerror=null;this.src='https://via.placeholder.com/130x130?text=BDG';">
+      </div>
+    </div>
+  </div>
+
+  <div style="text-align: center;">
+    <div class="tag">
+      <span class="live-dot"></span> 
+      🚀 OFFICIAL SIGNALS GROUP • LIVE 24/7
+    </div>
+  </div>
+
+  <div class="main-text">
+    ⚡ RECOVER ALL YOUR LOSSES ⚡
+  </div>
+
+  <div class="highlight-grid">
+    <div class="highlight">
+      <i class="fas fa-chart-line"></i> 🎯 95%+ Accurate Insights
+    </div>
+    <div class="highlight">
+      <i class="fas fa-robot"></i> 🤖 AI + VIP Quantum Analysis
+    </div>
+  </div>
+
+  <a href="https://t.me/+-tp9RIxlWgAyNDBl" class="btn-telegram" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-telegram-plane"></i> JOIN TELEGRAM NOW
+  </a>
+
+  <div class="ads">
+    🌟 Ads Setup by @AmitAdsAgency 🌟<br>
+    <a href="https://t.me/Amit_K_Loot" target="_blank" rel="noopener noreferrer">📲 t.me/Amit_K_Loot</a>
+  </div>
+
+  <div class="footer">
+    🎨 Premium signals & exclusive market-moving insights — direct to your Telegram.<br>
+    Join a colorful community of traders and dominate the market with data-driven accuracy.
+  </div>
+</div>
+
+<script>
+  (function() {
+    const container = document.querySelector('.container');
+    if(container) {
+      document.addEventListener('mousemove', function(e) {
+        const rect = container.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width) * 100;
+        const y = ((e.clientY - rect.top) / rect.height) * 100;
+        container.style.setProperty('--x-pos', `${x}%`);
+        container.style.setProperty('--y-pos', `${y}%`);
+      });
+    }
+  })();
+</script>
+
+</body>
+</html>
